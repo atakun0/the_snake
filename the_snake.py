@@ -1,3 +1,5 @@
+"""Классическая игра «Змейка» на Pygame."""
+
 from random import choice
 
 import pygame
